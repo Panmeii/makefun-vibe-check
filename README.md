@@ -1,6 +1,8 @@
 # Vibe Check
 
-[![make.fun](https://img.shields.io/badge/make.fun-Vibe%20Check-blue)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Panmeii/makefun-vibe-check/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/Panmeii/makefun-vibe-check/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
 One funny, specific line naming the vibe this codebase gives off — entered in
 the [Vibe Check](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b) bounty

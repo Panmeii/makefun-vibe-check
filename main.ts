@@ -162,6 +162,17 @@ function verifyGate(line: string): GateCheck[] {
     detail: "printable UTF-8 text",
   });
 
+  // 8. It must be the codebase's own voice: a first-person claim, so
+  //    the vibe is named by the code itself, not observed from the
+  //    outside like a review of someone else's repo.
+  checks.push({
+    name: "own voice (my)",
+    ok: /\bmy\b/i.test(line),
+    detail: /\bmy\b/i.test(line)
+      ? 'claims its own vibe with "my"'
+      : "no first-person claim of the vibe",
+  });
+
   return checks;
 }
 
